@@ -6,7 +6,7 @@ loadRespecWithConfiguration({
   shortName: "mod-geo",
   specType: "HR",
   specStatus: "DEF",
-  publishDate: "2025-06-04",
+  publishDate: "2026-06-04",
   publishVersion: "1.0.4",
   previousPublishDate: "2025-05-22",
   previousPublishVersion: "1.0.3",
