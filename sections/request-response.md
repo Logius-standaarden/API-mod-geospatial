@@ -81,12 +81,12 @@ JSON-FG offers the following additional capabilities beyond those of GeoJSON:
 
 1) Coordinate reference systems other than WGS 84;
 2) Temporal data via a timestamp or interval;
-3) 3D capabilities via four new data types:  
-   - Polyhedron (composed of faces; see Figure 2)
+3) 3D capabilities via four new data types:
+   - Polyhedron (composed of faces)
    - MultiPolyhedron
    - Prism (base geometry with 'height from' and 'height to' as additional attributes; similar to 2.5D)
    - MultiPrism
-4) Use of arcs via five new data types (see Figure 3):  
+4) Use of arcs via five new data types:
    - CircularString
    - CompoundCurve
    - CurvePolygon
